@@ -19,3 +19,4 @@ A responsive, static HTML/CSS/JavaScript portfolio created for IST 256 Lab 13.
 - The site uses a LinkedIn contact link rather than a nonfunctional email form.
 - The modal project details can be replaced with actual GitHub repository links later.
 - AI assistance is documented in `AI_USAGE.md`.
+Personal portfolio website created for IST 256.
